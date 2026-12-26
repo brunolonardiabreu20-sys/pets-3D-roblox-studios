@@ -2,7 +2,9 @@
 
 Four original animals, one egg and a playable review room. Check the same pet as a hatch reward, a tiny collection card and a giant. Everything is built from editable Roblox parts and Luau.
 
-![The four pets and their collection cards in Studio](media/collection.jpg)
+![Four egg reveals and the field guide recorded in Studio](media/hatch.gif)
+
+[Full-size collection screenshot](media/collection.jpg) · [Visual comparison for every pet](docs/review.md)
 
 ## Start in Studio
 
