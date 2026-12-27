@@ -1,6 +1,6 @@
 # Sketchbook · Three more hatches
 
-Use these briefs to design a fifth pet. They are paper studies. The playable collection contains Briar, Sorbet, Cinder and Vesper.
+These three sketches became Pip, Miso and Tack in [Bloom Bay](../bloom-bay/README.md). The original briefs below show where the design started. The first collection, Tidepool, contains Briar, Sorbet, Cinder and Vesper.
 
 ## Pick the outline first
 

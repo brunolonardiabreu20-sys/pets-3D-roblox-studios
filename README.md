@@ -1,4 +1,12 @@
-# Tidepool · Roblox pet lab
+# Roblox pet lab
+
+Nine original pets in two playable Roblox Studio places. Start with [Bloom Bay](bloom-bay/README.md) for the five newest pets, editable Blender animation and a flower island hatch room.
+
+![Pip, Miso, Tack, Luma and Biscuit on their islands in Roblox Studio](bloom-bay/media/group.jpg)
+
+[Open Bloom Bay in Studio](bloom-bay/BloomBay.rbxlx) · [Get the Blender file](bloom-bay/blender/BloomBay.blend) · [Watch the preview](bloom-bay/media/bloom.gif) · [Learn from the five tutorials](bloom-bay/docs/tutorials.md)
+
+## Tidepool
 
 Four original animals, one egg and a playable review room. Check the same pet as a hatch reward, a tiny collection card and a giant. Everything is built from editable Roblox parts and Luau.
 
