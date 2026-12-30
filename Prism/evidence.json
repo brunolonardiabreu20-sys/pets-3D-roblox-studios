@@ -1,0 +1,537 @@
+{
+  "study": "Prism | 15 Blender studies",
+  "distances": "Camera to focus, studs",
+  "checks": {
+    "poseCount": 25,
+    "results": {
+      "Onyx": {
+        "ground": 0,
+        "parts": 211
+      },
+      "Hatch": {
+        "ground": -2.2351741790771484e-8,
+        "parts": 298
+      },
+      "Cabana": {
+        "ground": 0,
+        "parts": 192
+      },
+      "Caldera": {
+        "FistEast": 0.000003394098021081149,
+        "FistWest": 0.000003394098021081149,
+        "ground": -2.2351741790771484e-8,
+        "parts": 233
+      },
+      "Tempest": {
+        "ground": -7.450580596923828e-9,
+        "parts": 294
+      },
+      "Halo": {
+        "ground": -7.450580596923828e-9,
+        "parts": 277
+      },
+      "Geode": {
+        "tailGap": 1.1495209999176002,
+        "ground": 0,
+        "parts": 181
+      },
+      "Rime": {
+        "parts": 269,
+        "ground": -7.450580596923828e-9,
+        "headArmorGap": 0.21684875972581863
+      },
+      "Atoll": {
+        "ground": -0.000076944830652792,
+        "parts": 169
+      },
+      "Bristle": {
+        "ground": 0,
+        "parts": 30
+      },
+      "Folio": {
+        "ground": 0,
+        "parts": 173
+      },
+      "Tonic": {
+        "parts": 328,
+        "ground": 0,
+        "counterTop": 2.9295000322163105
+      },
+      "Munch": {
+        "ground": 0,
+        "parts": 173
+      },
+      "Cinder": {
+        "ground": -2.2351741790771484e-8,
+        "parts": 160
+      },
+      "Tempo": {
+        "ground": 0,
+        "hingeDrift": 0,
+        "hingeInset": 0.19808654487133026,
+        "parts": 186
+      }
+    }
+  },
+  "fit": {
+    "samples": 17,
+    "axes": "bottom, top, left, right in normalized viewport [-1,1]",
+    "results": {
+      "Onyx": "-0.71 0.67 -0.51 0.68",
+      "Hatch": "-0.80 0.83 -0.52 0.68",
+      "Cabana": "-0.83 0.88 -0.57 0.56",
+      "Caldera": "-0.87 0.86 -0.49 0.39",
+      "Tempest": "-0.87 0.87 -0.50 0.51",
+      "Halo": "-0.87 0.86 -0.56 0.61",
+      "Geode": "-0.73 0.75 -0.59 0.45",
+      "Rime": "-0.84 0.81 -0.69 0.41",
+      "Atoll": "-0.86 0.77 -0.45 0.59",
+      "Bristle": "-0.86 0.82 -0.41 0.47",
+      "Folio": "-0.73 0.69 -0.45 0.67",
+      "Tonic": "-0.89 0.85 -0.39 0.37",
+      "Munch": "-0.90 0.84 -0.38 0.39",
+      "Cinder": "-0.76 0.83 -0.55 0.63",
+      "Tempo": "-0.81 0.76 -0.46 0.83"
+    }
+  },
+  "captures": {
+    "Bristle-5": {
+      "parts": 30,
+      "pose": 0,
+      "name": "01    Bristle   /   Cactus hedgehog",
+      "dist": 4.999999523162842
+    },
+    "Bristle-20": {
+      "parts": 30,
+      "pose": 0,
+      "name": "01    Bristle   /   Cactus hedgehog",
+      "dist": 20
+    },
+    "Bristle-50": {
+      "parts": 30,
+      "pose": 0,
+      "name": "01    Bristle   /   Cactus hedgehog",
+      "dist": 49.999996185302734
+    },
+    "Cinder-5": {
+      "parts": 160,
+      "pose": 1,
+      "name": "02    Cinder   /   Lava fox",
+      "dist": 5
+    },
+    "Cinder-20": {
+      "parts": 160,
+      "pose": 1,
+      "name": "02    Cinder   /   Lava fox",
+      "dist": 20
+    },
+    "Cinder-50": {
+      "parts": 160,
+      "pose": 1,
+      "name": "02    Cinder   /   Lava fox",
+      "dist": 50
+    },
+    "Folio-5": {
+      "parts": 173,
+      "pose": 0.26,
+      "name": "03    Folio   /   Origami owl",
+      "dist": 5
+    },
+    "Folio-20": {
+      "parts": 173,
+      "pose": 0.26,
+      "name": "03    Folio   /   Origami owl",
+      "dist": 20
+    },
+    "Folio-50": {
+      "parts": 173,
+      "pose": 0.26,
+      "name": "03    Folio   /   Origami owl",
+      "dist": 49.999996185302734
+    },
+    "Munch-5": {
+      "parts": 173,
+      "pose": 0.783,
+      "name": "04    Munch   /   Mimic chest",
+      "dist": 5.000000953674316
+    },
+    "Munch-20": {
+      "parts": 173,
+      "pose": 0.783,
+      "name": "04    Munch   /   Mimic chest",
+      "dist": 20
+    },
+    "Munch-50": {
+      "parts": 173,
+      "pose": 0.783,
+      "name": "04    Munch   /   Mimic chest",
+      "dist": 50
+    },
+    "Cabana-5": {
+      "parts": 192,
+      "pose": 0,
+      "name": "05    Cabana   /   Beach hut crab",
+      "dist": 5
+    },
+    "Cabana-20": {
+      "parts": 192,
+      "pose": 0,
+      "name": "05    Cabana   /   Beach hut crab",
+      "dist": 20
+    },
+    "Cabana-50": {
+      "parts": 192,
+      "pose": 0,
+      "name": "05    Cabana   /   Beach hut crab",
+      "dist": 50
+    },
+    "Onyx-5": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 4.999999523162842
+    },
+    "Onyx-20": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 19.999998092651367
+    },
+    "Onyx-50": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 49.999996185302734
+    },
+    "Geode-5": {
+      "parts": 181,
+      "pose": 0.32,
+      "name": "07    Geode   /   Crystal scorpion",
+      "dist": 4.999999523162842
+    },
+    "Geode-20": {
+      "parts": 181,
+      "pose": 0.32,
+      "name": "07    Geode   /   Crystal scorpion",
+      "dist": 19.999998092651367
+    },
+    "Geode-50": {
+      "parts": 181,
+      "pose": 0.32,
+      "name": "07    Geode   /   Crystal scorpion",
+      "dist": 50
+    },
+    "Tempo-5": {
+      "parts": 186,
+      "pose": 0.012,
+      "name": "08    Tempo   /   Clockwork hummingbird",
+      "dist": 5
+    },
+    "Tempo-20": {
+      "parts": 186,
+      "pose": 0.012,
+      "name": "08    Tempo   /   Clockwork hummingbird",
+      "dist": 20
+    },
+    "Tempo-50": {
+      "parts": 186,
+      "pose": 0.012,
+      "name": "08    Tempo   /   Clockwork hummingbird",
+      "dist": 50
+    },
+    "Tonic-5": {
+      "parts": 328,
+      "pose": 0,
+      "name": "09    Tonic   /   Walking potion shop",
+      "dist": 5
+    },
+    "Tonic-20": {
+      "parts": 328,
+      "pose": 0,
+      "name": "09    Tonic   /   Walking potion shop",
+      "dist": 20
+    },
+    "Tonic-50": {
+      "parts": 328,
+      "pose": 0,
+      "name": "09    Tonic   /   Walking potion shop",
+      "dist": 50
+    },
+    "Rime-5": {
+      "parts": 269,
+      "pose": 0.28,
+      "name": "10    Rime   /   Ice-armored rhino",
+      "dist": 5.000000476837158
+    },
+    "Rime-20": {
+      "parts": 269,
+      "pose": 0.28,
+      "name": "10    Rime   /   Ice-armored rhino",
+      "dist": 20.000001907348633
+    },
+    "Rime-50": {
+      "parts": 269,
+      "pose": 0.28,
+      "name": "10    Rime   /   Ice-armored rhino",
+      "dist": 50.000003814697266
+    },
+    "Tempest-5": {
+      "parts": 294,
+      "pose": 0.25,
+      "name": "11    Tempest   /   Storm hydra",
+      "dist": 5
+    },
+    "Tempest-20": {
+      "parts": 294,
+      "pose": 0.25,
+      "name": "11    Tempest   /   Storm hydra",
+      "dist": 20
+    },
+    "Tempest-50": {
+      "parts": 294,
+      "pose": 0.25,
+      "name": "11    Tempest   /   Storm hydra",
+      "dist": 50.000003814697266
+    },
+    "Caldera-5": {
+      "parts": 233,
+      "pose": 0.98,
+      "name": "12    Caldera   /   Volcano gorilla",
+      "dist": 4.999999523162842
+    },
+    "Caldera-20": {
+      "parts": 233,
+      "pose": 0.98,
+      "name": "12    Caldera   /   Volcano gorilla",
+      "dist": 19.999998092651367
+    },
+    "Caldera-50": {
+      "parts": 233,
+      "pose": 0.98,
+      "name": "12    Caldera   /   Volcano gorilla",
+      "dist": 49.999996185302734
+    },
+    "Atoll-5": {
+      "parts": 169,
+      "pose": 0.22,
+      "name": "13    Atoll   /   Village whale",
+      "dist": 5.000000476837158
+    },
+    "Atoll-20": {
+      "parts": 169,
+      "pose": 0.22,
+      "name": "13    Atoll   /   Village whale",
+      "dist": 20.000001907348633
+    },
+    "Atoll-50": {
+      "parts": 169,
+      "pose": 0.22,
+      "name": "13    Atoll   /   Village whale",
+      "dist": 50.00000762939453
+    },
+    "Halo-5": {
+      "parts": 277,
+      "pose": 1,
+      "name": "14    Halo   /   Eclipse fox",
+      "dist": 5
+    },
+    "Halo-20": {
+      "parts": 277,
+      "pose": 1,
+      "name": "14    Halo   /   Eclipse fox",
+      "dist": 20
+    },
+    "Halo-50": {
+      "parts": 277,
+      "pose": 1,
+      "name": "14    Halo   /   Eclipse fox",
+      "dist": 50
+    },
+    "Hatch-5": {
+      "parts": 298,
+      "pose": 1,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 5.000000476837158
+    },
+    "Hatch-20": {
+      "parts": 298,
+      "pose": 1,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 20.000001907348633
+    },
+    "Hatch-50": {
+      "parts": 298,
+      "pose": 1,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 50.000003814697266
+    },
+    "Bristle-read": {
+      "parts": 30,
+      "pose": 0,
+      "name": "01    Bristle   /   Cactus hedgehog",
+      "dist": 30
+    },
+    "Cinder-rest": {
+      "parts": 160,
+      "pose": 0,
+      "name": "02    Cinder   /   Lava fox",
+      "dist": 11.579999923706055
+    },
+    "Cinder-alert": {
+      "parts": 160,
+      "pose": 1,
+      "name": "02    Cinder   /   Lava fox",
+      "dist": 11.579999923706055
+    },
+    "Folio-top": {
+      "parts": 173,
+      "pose": 0.26,
+      "name": "03    Folio   /   Origami owl",
+      "dist": 14.187498092651367
+    },
+    "Folio-back": {
+      "parts": 173,
+      "pose": 0.26,
+      "name": "03    Folio   /   Origami owl",
+      "dist": 14.1875
+    },
+    "Munch-shut": {
+      "parts": 173,
+      "pose": 0,
+      "name": "04    Munch   /   Mimic chest",
+      "dist": 12.65000057220459
+    },
+    "Munch-open": {
+      "parts": 173,
+      "pose": 1,
+      "name": "04    Munch   /   Mimic chest",
+      "dist": 12.65000057220459
+    },
+    "Cabana-off": {
+      "parts": 192,
+      "pose": 1,
+      "name": "05    Cabana   /   Beach hut crab",
+      "dist": 16.149999618530273
+    },
+    "Onyx-black0": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 11.379999160766602
+    },
+    "Onyx-black50": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 13.940499305725098
+    },
+    "Onyx-black120": {
+      "parts": 211,
+      "pose": 0.26,
+      "name": "06    Onyx   /   Saber-tooth tiger",
+      "dist": 11.380000114440918
+    },
+    "Geode-curl": {
+      "parts": 181,
+      "pose": 1,
+      "name": "07    Geode   /   Crystal scorpion",
+      "dist": 13.539999961853027
+    },
+    "Geode-rest": {
+      "parts": 181,
+      "pose": 0,
+      "name": "07    Geode   /   Crystal scorpion",
+      "dist": 13.539999961853027
+    },
+    "Tempo-fold": {
+      "parts": 186,
+      "pose": 1,
+      "name": "08    Tempo   /   Clockwork hummingbird",
+      "dist": 10.75
+    },
+    "Tempo-span": {
+      "parts": 186,
+      "pose": 0,
+      "name": "08    Tempo   /   Clockwork hummingbird",
+      "dist": 10.75
+    },
+    "Tonic-scale": {
+      "parts": 328,
+      "pose": 1,
+      "name": "09    Tonic   /   Walking potion shop",
+      "dist": 16.906200408935547
+    },
+    "Tonic-legs": {
+      "parts": 328,
+      "pose": 0,
+      "name": "09    Tonic   /   Walking potion shop",
+      "dist": 16.906200408935547
+    },
+    "Rime-turn": {
+      "parts": 269,
+      "pose": 1,
+      "name": "10    Rime   /   Ice-armored rhino",
+      "dist": 11.410000801086426
+    },
+    "Rime-bare": {
+      "parts": 269,
+      "pose": 1,
+      "name": "10    Rime   /   Ice-armored rhino",
+      "dist": 11.410000801086426
+    },
+    "Tempest-front": {
+      "parts": 294,
+      "pose": 0.25,
+      "name": "11    Tempest   /   Storm hydra",
+      "dist": 16.279998779296875
+    },
+    "Caldera-up": {
+      "parts": 233,
+      "pose": 0,
+      "name": "12    Caldera   /   Volcano gorilla",
+      "dist": 17.639997482299805
+    },
+    "Caldera-down": {
+      "parts": 233,
+      "pose": 1,
+      "name": "12    Caldera   /   Volcano gorilla",
+      "dist": 17.639997482299805
+    },
+    "Atoll-village": {
+      "parts": 169,
+      "pose": 0.22,
+      "name": "13    Atoll   /   Village whale",
+      "dist": 16.270002365112305
+    },
+    "Halo-front": {
+      "parts": 277,
+      "pose": 1,
+      "name": "14    Halo   /   Eclipse fox",
+      "dist": 14.139999389648438
+    },
+    "Halo-back": {
+      "parts": 277,
+      "pose": 1,
+      "name": "14    Halo   /   Eclipse fox",
+      "dist": 14.139999389648438
+    },
+    "Hatch-egg": {
+      "parts": 298,
+      "pose": 0,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 16.5
+    },
+    "Hatch-half": {
+      "parts": 298,
+      "pose": 0.5,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 16.5
+    },
+    "Hatch-dragon": {
+      "parts": 298,
+      "pose": 1,
+      "name": "15    Hatch   /   Dragon egg",
+      "dist": 16.5
+    }
+  }
+}

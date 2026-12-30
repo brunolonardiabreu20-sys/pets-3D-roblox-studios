@@ -5,3 +5,7 @@
 *.rbxlx.rbxlx
 .DS_Store
 Thumbs.db
+__pycache__/
+*.pyc
+*.blend[0-9]*
+Prism/.build/

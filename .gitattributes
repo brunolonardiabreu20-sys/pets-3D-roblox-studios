@@ -2,5 +2,7 @@
 *.jpg binary
 *.gif binary
 *.blend binary
+*.png binary
+*.mp4 binary
 *.rbxlx text eol=lf
 *.rbxmx text eol=lf

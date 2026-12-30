@@ -1,6 +1,26 @@
 # Roblox pet lab
 
-Nine original pets in two playable Roblox Studio places. Start with [Bloom Bay](bloom-bay/README.md) for the five newest pets, editable Blender animation and a flower island hatch room.
+Use this library to build pets, stage egg hatches and check how a model reads at gameplay distance. Start with the [game development guide](docs/modeling.md) to find an example for your next build.
+
+## Prism · 15 Blender studies
+
+[Open the model catalog](Prism/README.md) · [Compare 73 Studio shots](Prism/SHOTS.md) · [Watch the 52-second tour](Prism/Studio-tour.mp4) · [Get the Studio place](Prism/Prism.rbxlx)
+
+![The fifteen Blender builds, from the cactus hedgehog to a transforming dragon egg](Prism/Prism.png)
+
+Each study has an editable [Blender scene](Prism/blend/), a [script-free Roblox model](Prism/models/) and a pose test in the local gallery. Download this repository with **Code → Download ZIP**, extract it, open **Prism/Prism.rbxlx** and press **Play**. Select **15** and switch between **A**, **Half** and **B** to see the shell become wings, armor and a tail.
+
+## Compare two modeling styles
+
+The same five characters appear in two sets. [Compare them side by side](Facets/README.md#compare-the-studio-captures) or see the [silhouette test](Wildcards/media/Silhouettes.jpg).
+
+| [Wildcards · rounded](Wildcards/README.md) | [Facets · blocks and wedges](Facets/README.md) |
+| --- | --- |
+| ![Rounded set](Wildcards/media/All.jpg) | ![Angular set](Facets/media/All.jpg) |
+
+## Bloom Bay
+
+[Bloom Bay](bloom-bay/README.md) includes five pets, editable Blender animation and a flower island hatch room.
 
 ![Pip, Miso, Tack, Luma and Biscuit on their islands in Roblox Studio](bloom-bay/media/group.jpg)
 
@@ -14,7 +34,7 @@ Four original animals, one egg and a playable review room. Check the same pet as
 
 [Full-size collection screenshot](media/collection.jpg) · [Visual comparison for every pet](docs/review.md)
 
-## Start in Studio
+### Start Tidepool in Studio
 
 1. Download this repository with **Code → Download ZIP**, extract it and open [HatchLab.rbxlx](HatchLab.rbxlx) in Roblox Studio.
 2. In Edit, expand **Workspace → Tidepool** to inspect the models. Press **Play** to see the first hatch. The demo uses a client camera, so use Play instead of Run.
@@ -24,7 +44,7 @@ Four original animals, one egg and a playable review room. Check the same pet as
 | --- | --- | --- |
 | ![Egg](media/egg.jpg) | ![Briar emerging](media/reveal.jpg) | ![Giant owl](media/giant.jpg) |
 
-## Take the pets into another place
+### Take the Tidepool pets into another place
 
 For static art, insert [Tidepool.rbxmx](Tidepool.rbxmx) from file into Workspace. It contains the four models and no scripts. For reusable animated copies, copy only [Critters](src/Critters.luau) as a ModuleScript to ReplicatedStorage. The following example creates a display model with its feet at the origin.
 
@@ -46,7 +66,7 @@ The models face local +Z. They are anchored and have collision, touch and spatia
 - [Five egg games and a YouTube viewing guide](docs/pets.md) starts with **Steal An Egg** and **Throw An Egg Into Space**. [Two more case studies](docs/extra-pets.md) cover shell patterns and expressions.
 - [Three design briefs](docs/design.md), [mesh production research](docs/mesh.md) and [inventory integration checklist](docs/integration.md) are optional next steps. The demo cycles through known results and makes no inventory grants.
 
-## Source map
+## Tidepool source map
 
 | File | What to change |
 | --- | --- |
